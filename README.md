@@ -4,9 +4,9 @@
 
 <img src="https://komarev.com/ghpvc/?username=samarthmutagekar23work&label=Profile+Views&color=0e75b6&style=for-the-badge"/>
 
-# 🚀 DevOps Engineer | Cloud Enthusiast | Full Stack Developer
+# 🚀 DevOps Engineer | Cloud Enthusiast
 
-Building scalable cloud infrastructure, automating deployments, and securing CI/CD pipelines.
+Building scalable cloud infrastructure, automating deployments, and implementing secure CI/CD pipelines.
 
 </div>
 
@@ -16,74 +16,26 @@ Building scalable cloud infrastructure, automating deployments, and securing CI/
 
 - 🎓 MCA Student
 - ☁️ Learning Azure & AWS
+- 🚀 Passionate about DevOps & Cloud Engineering
 - 🐳 Docker & Kubernetes Enthusiast
-- ⚡ Terraform Infrastructure Automation
-- 🔥 CI/CD using Jenkins & GitHub Actions
-- 📈 Monitoring with Prometheus & Grafana
-- 🔒 DevSecOps using Trivy, SonarQube & OWASP
+- ⚡ Infrastructure Automation using Terraform
+- 🔥 CI/CD with Jenkins & GitHub Actions
+- 📈 Monitoring using Prometheus & Grafana
+- 🔒 DevSecOps with SonarQube, Trivy & OWASP
 - 🌱 Currently preparing for Microsoft AZ-900
 
 ---
 
 # 🏆 Certifications
 
-- ✅ AWS Cloud Practitioner *(Coming Soon)*
-- ✅ Microsoft Azure Fundamentals (AZ-900) *(Preparing)*
-- ✅ DevOps Projects
+- 🎯 Microsoft Azure Fundamentals (AZ-900) *(Preparing)*
+- 🎯 AWS Cloud Practitioner *(Next Goal)*
 
 ---
 
-# 🚀 Featured Projects
+# 🛠️ Tech Stack
 
-## 🔥 DevOps
-
-### 🍔 Zomato Clone Enterprise CI/CD
-
-- Jenkins Pipeline
-- SonarQube
-- Trivy
-- OWASP
-- Docker
-- Prometheus
-- Grafana
-- EC2 Deployment
-
-🔗 https://github.com/samarthmutagekar23work/zomato_clone_ci-cd
-
----
-
-### ☁️ Terraform Infrastructure
-
-Provision AWS Infrastructure
-
-- EC2
-- VPC
-- IAM
-- Security Groups
-
-🔗 https://github.com/samarthmutagekar23work/Terraform
-
----
-
-### 🚀 Node.js on AWS EC2
-
-Complete Deployment Guide
-
-🔗 https://github.com/samarthmutagekar23work/Deploying-a-Node-Js-Application-on-AWS-EC2
-
----
-
-### 💻 Portfolio
-
-Next.js + TypeScript
-
-🔗 https://github.com/samarthmutagekar23work/portfolio
-
----
-
-# 🛠 Tech Stack
-
-## ☁ Cloud
+## ☁️ Cloud
 
 <p>
 <img src="https://skillicons.dev/icons?i=aws,azure"/>
@@ -101,12 +53,6 @@ Next.js + TypeScript
 <img src="https://skillicons.dev/icons?i=nodejs,express"/>
 </p>
 
-## 🌐 Frontend
-
-<p>
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,typescript,javascript"/>
-</p>
-
 ## 💾 Database
 
 <p>
@@ -119,10 +65,10 @@ Next.js + TypeScript
 <img src="https://skillicons.dev/icons?i=linux,bash"/>
 </p>
 
-## ⚙ Tools
+## ⚙️ Programming & Tools
 
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,python"/>
+<img src="https://skillicons.dev/icons?i=python,git,github,vscode"/>
 </p>
 
 ---
@@ -153,11 +99,7 @@ Next.js + TypeScript
 
 <p align="left">
 
-<a href="https://linkedin.com/in/YOUR-LINKEDIN">
-<img src="https://skillicons.dev/icons?i=linkedin"/>
-</a>
-
-<a href="mailto:YOURMAIL@gmail.com">
+<a href="mailto:samarthmutagekar.dev@gmail.com">
 <img src="https://skillicons.dev/icons?i=gmail"/>
 </a>
 
@@ -169,6 +111,6 @@ Next.js + TypeScript
 
 ---
 
-# 💡 Quote
+# 💡 DevOps Philosophy
 
-> "Automate everything that can be automated."
+> **"Automate repetitive tasks, secure every deployment, and continuously improve the delivery pipeline."**
